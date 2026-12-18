@@ -10,14 +10,14 @@
     />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="GANTZ Explore · Platform 2" />
-    <meta property="og:description" content="Walk the subway station from GANTZ Chapter 1. Unofficial fan demo." />
+    <meta property="og:description" content="Walk the subway station from GANTZ Chapter 1, wait for the express, then the room. Fan demo." />
     <meta property="og:url" content="https://x-dimension-art.github.io/gantz-explore/" />
     <meta property="og:image" content="https://x-dimension-art.github.io/gantz-explore/preview.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="GANTZ Explore · Platform 2" />
-    <meta name="twitter:description" content="Walk the subway station from GANTZ Chapter 1. Unofficial fan demo." />
+    <meta name="twitter:description" content="Walk the subway station from GANTZ Chapter 1, wait for the express, then the room. Fan demo." />
     <meta name="twitter:image" content="https://x-dimension-art.github.io/gantz-explore/preview.png" />
     <title>GANTZ Explore · Platform 2</title>
     <link
@@ -104,7 +104,7 @@
       }
     </style>
     
-    <link rel="stylesheet" crossorigin href="./assets/index-BgzJuVsF.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-h4TWV4c4.css">
   </head>
   <body>
     <div id="loading">
@@ -134,6 +134,14 @@
         aria-label="Walk around the station with WASD. Drag to look around. Press Escape for controls."
         tabindex="0"
       ></canvas>
+      <div id="room" hidden>
+        <img
+          id="room-art"
+          alt="Kei and Kato stand in a bare apartment, facing a large black sphere."
+          decoding="async"
+          draggable="false"
+        />
+      </div>
       <div class="frame" aria-hidden="true"></div>
       <div id="stick" hidden aria-hidden="true"><b></b></div>
       <div id="target" aria-hidden="true" hidden></div>
@@ -201,6 +209,16 @@
             </span>
             <kbd id="depart-key" class="desk">T</kbd>
           </button>
+        </div>
+        <div id="room-offer" class="plaque" role="group" aria-label="The next moment" hidden>
+          <button id="room-go" aria-label="Go to the room">
+            <span class="caption">
+              <span id="room-kicker">Next</span>
+              <strong id="room-label">The room</strong>
+            </span>
+            <span data-icon="right"></span>
+          </button>
+          <button id="room-skip" data-icon="close" aria-label="Dismiss"></button>
         </div>
         <div id="pa" class="plaque" hidden>
           <span class="pa-number">2</span>
@@ -278,7 +296,7 @@
         </header>
         <div class="still-grid" id="stills"></div>
         <footer>
-          <span>Explore ten moments from Chapter 1 in any order.</span>
+          <span>Ten moments from Chapter 1 in any order, then the room.</span>
           <b>GANTZ</b>
         </footer>
       </dialog>
@@ -453,7 +471,7 @@
         <a id="download-frame">Download PNG</a>
       </dialog>
     </main>
-  <script type="module" crossorigin src="./assets/index-BbQ_ruSb.js"></script><template id="third-party-notices"><pre># ----------------------------------------------------------------- #
+  <script type="module" crossorigin src="./assets/index-Blqy3BOd.js"></script><template id="third-party-notices"><pre># ----------------------------------------------------------------- #
 #           HTS Voice "Mei"                                         #
 #           released by MMDAgent Project Team                       #
 #           http://www.mmdagent.jp/                                 #

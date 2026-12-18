@@ -1,6 +1,6 @@
 # GANTZ Explore · Platform 2
 
-Walk the subway station from GANTZ Chapter 1, in ink and screentone, and wait for the express.
+Walk the subway station from GANTZ Chapter 1, in ink and screentone, wait for the express, then step into the room.
 
 **[Play it →](https://x-dimension-art.github.io/gantz-explore/)**
 
@@ -17,6 +17,7 @@ Walk the subway station from GANTZ Chapter 1, in ink and screentone, and wait fo
 | Kei's magazine | B | Tap the magazine |
 | Panel index | V | Panel button |
 | Express train | T | Train button |
+| The room | After the express, or the panel index | Same |
 | Menu | Esc | Top right |
 
 Unofficial fan demo based on GANTZ by Hiroya Oku. Non-commercial, no official affiliation.
